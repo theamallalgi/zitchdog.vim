@@ -3,7 +3,7 @@ set background=dark
 highlight clear
 if exists('syntax_on') | syntax reset | endif
 let g:colors_name = 'zitchdog-pine'
-let g:terminal_ansi_colors = ['#070508', '#ff4939', '#428c49', '#c96d06', '#69689b', '#9c467d', '#69689b', '#b996a8', '#070508', '#ff4939', '#428c49', '#c96d06', '#69689b', '#9c467d', '#69689b', '#b996a8']
+let g:terminal_ansi_colors = ['#070508', '#ff4939', '#428c49', '#c96d06', '#69689b', '#9c467d', '#188e5c', '#b996a8', '#070508', '#ff4939', '#428c49', '#c96d06', '#69689b', '#9c467d', '#188e5c', '#b996a8']
 highlight Bold gui=bold cterm=bold
 highlight Boolean guifg=#428c49 ctermfg=65 gui=NONE cterm=NONE
 highlight Character guifg=#428c49 ctermfg=65 gui=bold cterm=bold
@@ -68,8 +68,8 @@ highlight Italic gui=italic cterm=italic
 highlight Keyword guifg=#9c467d ctermfg=132 gui=NONE cterm=NONE
 highlight Label guifg=#9c467d ctermfg=132 gui=NONE cterm=NONE
 highlight LineNr guifg=#281b24 ctermfg=235 gui=NONE cterm=NONE
-highlight LspFloatWinBorder gui=NONE cterm=NONE
-highlight LspFloatWinNormal gui=NONE cterm=NONE
+highlight! link LspFloatWinBorder FloatBorder
+highlight! link LspFloatWinNormal NormalFloat
 highlight LspInlayHint guifg=#5f3c81 ctermfg=60 gui=NONE cterm=NONE
 highlight LspReferenceRead guibg=#0a1613 ctermbg=233 gui=NONE cterm=NONE
 highlight LspReferenceTarget guibg=#462809 ctermbg=235 gui=NONE cterm=NONE
@@ -150,6 +150,9 @@ highlight ZitchBgAmethyst guibg=#201520 ctermbg=234 gui=NONE cterm=NONE
 highlight ZitchBgAsh guibg=#191219 ctermbg=233 gui=NONE cterm=NONE
 highlight ZitchBgAubergine guibg=#12080d ctermbg=233 gui=NONE cterm=NONE
 highlight ZitchBgBlack guibg=#070508 ctermbg=232 gui=NONE cterm=NONE
+highlight ZitchBgBlendingBlue guibg=#121429 ctermbg=234 gui=NONE cterm=NONE
+highlight ZitchBgBlendingGreen guibg=#091511 ctermbg=233 gui=NONE cterm=NONE
+highlight ZitchBgBlendingRed guibg=#240d12 ctermbg=233 gui=NONE cterm=NONE
 highlight ZitchBgBlue guibg=#69689b ctermbg=60 gui=NONE cterm=NONE
 highlight ZitchBgCharcoal guibg=#0a070b ctermbg=232 gui=NONE cterm=NONE
 highlight ZitchBgClay guibg=#462809 ctermbg=235 gui=NONE cterm=NONE
@@ -168,6 +171,9 @@ highlight ZitchBgMaroon guibg=#3f0002 ctermbg=52 gui=NONE cterm=NONE
 highlight ZitchBgMauve guibg=#281b24 ctermbg=235 gui=NONE cterm=NONE
 highlight ZitchBgMulberry guibg=#2d1e26 ctermbg=235 gui=NONE cterm=NONE
 highlight ZitchBgOrange guibg=#c96d06 ctermbg=166 gui=NONE cterm=NONE
+highlight ZitchBgPartingBlue guibg=#051177 ctermbg=18 gui=NONE cterm=NONE
+highlight ZitchBgPartingLilac guibg=#5f3c81 ctermbg=60 gui=NONE cterm=NONE
+highlight ZitchBgPartingWhite guibg=#c0c9c3 ctermbg=251 gui=NONE cterm=NONE
 highlight ZitchBgPine guibg=#0a1613 ctermbg=233 gui=NONE cterm=NONE
 highlight ZitchBgPink guibg=#da5b64 ctermbg=167 gui=NONE cterm=NONE
 highlight ZitchBgPurple guibg=#9c467d ctermbg=132 gui=NONE cterm=NONE
@@ -178,6 +184,9 @@ highlight ZitchBgUmber guibg=#321c12 ctermbg=234 gui=NONE cterm=NONE
 highlight ZitchBgWhite guibg=#b996a8 ctermbg=139 gui=NONE cterm=NONE
 highlight ZitchBgYellow guibg=#b07c12 ctermbg=136 gui=NONE cterm=NONE
 highlight ZitchBlack guifg=#070508 ctermfg=232 gui=NONE cterm=NONE
+highlight ZitchBlendingBlue guifg=#121429 ctermfg=234 gui=NONE cterm=NONE
+highlight ZitchBlendingGreen guifg=#091511 ctermfg=233 gui=NONE cterm=NONE
+highlight ZitchBlendingRed guifg=#240d12 ctermfg=233 gui=NONE cterm=NONE
 highlight ZitchBlue guifg=#69689b ctermfg=60 gui=NONE cterm=NONE
 highlight ZitchCharcoal guifg=#0a070b ctermfg=232 gui=NONE cterm=NONE
 highlight ZitchClay guifg=#462809 ctermfg=235 gui=NONE cterm=NONE
@@ -196,6 +205,9 @@ highlight ZitchMaroon guifg=#3f0002 ctermfg=52 gui=NONE cterm=NONE
 highlight ZitchMauve guifg=#281b24 ctermfg=235 gui=NONE cterm=NONE
 highlight ZitchMulberry guifg=#2d1e26 ctermfg=235 gui=NONE cterm=NONE
 highlight ZitchOrange guifg=#c96d06 ctermfg=166 gui=NONE cterm=NONE
+highlight ZitchPartingBlue guifg=#051177 ctermfg=18 gui=NONE cterm=NONE
+highlight ZitchPartingLilac guifg=#5f3c81 ctermfg=60 gui=NONE cterm=NONE
+highlight ZitchPartingWhite guifg=#c0c9c3 ctermfg=251 gui=NONE cterm=NONE
 highlight ZitchPine guifg=#0a1613 ctermfg=233 gui=NONE cterm=NONE
 highlight ZitchPink guifg=#da5b64 ctermfg=167 gui=NONE cterm=NONE
 highlight ZitchPurple guifg=#9c467d ctermfg=132 gui=NONE cterm=NONE
@@ -225,7 +237,7 @@ highlight htmlArg guifg=#da5b64 ctermfg=167 gui=NONE cterm=NONE
 highlight htmlBold guifg=#b996a8 ctermfg=139 gui=bold cterm=bold
 highlight htmlBoldItalic guifg=#b996a8 ctermfg=139 gui=bold,italic cterm=bold,italic
 highlight htmlBoldUnderline guifg=#b996a8 ctermfg=139 gui=bold,underline cterm=bold,underline
-highlight htmlBoldUnderlineItalic guifg=#b996a8 ctermfg=139 gui=bold,italic cterm=bold,italic
+highlight htmlBoldUnderlineItalic guifg=#b996a8 ctermfg=139 gui=bold,italic,underline cterm=bold,italic,underline
 highlight htmlEndTag guifg=#b996a8 ctermfg=139 gui=NONE cterm=NONE
 highlight htmlH1 guifg=#b996a8 ctermfg=139 gui=NONE cterm=NONE
 highlight htmlItalic guifg=#b996a8 ctermfg=139 gui=italic cterm=italic
