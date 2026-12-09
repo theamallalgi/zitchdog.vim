@@ -1,4 +1,4 @@
-<img width="1400" height="784" alt="header" src="https://github.com/user-attachments/assets/7f06bada-0d73-4a1d-9d98-8e08ddbc9294" />
+<img width="1400" height="784" alt="Zitchdog for vim" src="https://github.com/user-attachments/assets/c6a9de46-289a-409e-bbcc-b5b9a8032a36" />
 
 # Zitchdog.vim
 
