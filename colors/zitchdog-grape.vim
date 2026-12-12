@@ -75,6 +75,8 @@ highlight LspReferenceRead guibg=#0b1618 ctermbg=233 gui=NONE cterm=NONE
 highlight LspReferenceTarget guibg=#331016 ctermbg=234 gui=NONE cterm=NONE
 highlight LspReferenceText guibg=#0b1618 ctermbg=233 gui=NONE cterm=NONE
 highlight LspReferenceWrite guibg=#0b1618 ctermbg=233 gui=NONE cterm=NONE
+highlight MCursor guifg=#0b080e ctermfg=232 guibg=#64aae2 ctermbg=74 gui=NONE cterm=NONE
+highlight MCursorVisual guibg=#212f4a ctermbg=236 gui=NONE cterm=NONE
 highlight Macro guifg=#8543e4 ctermfg=98 gui=NONE cterm=NONE
 highlight MatchParen guifg=#c0c9c3 ctermfg=251 guibg=#e4384c ctermbg=167 gui=bold cterm=bold
 highlight ModeMsg guifg=#8543e4 ctermfg=98 gui=NONE cterm=NONE
